@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>محرر C++</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-r from-blue-200 to-purple-200 min-h-screen flex items-center justify-center p-6">
+<div class="bg-white shadow-2xl rounded-xl p-8 w-full max-w-4xl">
+  <a href="cpp.html" class="text-blue-500 mb-4 inline-block">&larr; العودة لصفحة C++</a>
+  <h1 class="text-3xl font-bold mb-4 text-center">محرر كود C++</h1>
+  
+  <textarea id="code" class="w-full h-64 border rounded-lg p-3 font-mono text-sm focus:outline-none focus:ring-2 focus:ring-purple-400">
+#include <iostream>
+using namespace std;
+
+int main() {
+    cout << "Hello World";
+    return 0;
+}
+  </textarea>
+  
+  <button onclick="runCode()" class="mt-4 bg-purple-500 hover:bg-purple-600 text-white px-6 py-2 rounded-lg transition">تشغيل الكود</button>
+  <pre id="output" class="mt-4 bg-gray-100 p-3 rounded-lg text-sm"></pre>
+</div>
+
+<script>
+function runCode() {
+  let code = document.getElementById("code").value;
+  document.getElementById("output").innerText = "الكود:\n\n" + code;
+}
+</script>
+</body>
+</html>

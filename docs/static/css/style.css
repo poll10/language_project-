@@ -1,0 +1,53 @@
+/* تظليل للصناديق */
+.shadow-2xl {
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+/* تحسين الصور داخل البطاقات */
+img {
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+/* النصوص داخل البطاقات */
+p {
+    line-height: 1.6;
+    color: #4a5568; /* gray-700 */
+}
+
+/* العناوين */
+h1 {
+    font-weight: 700;
+}
+
+h2 {
+    font-weight: 600;
+}
+
+/* تأثير التحويم على الروابط */
+a:hover {
+    text-decoration: underline;
+}
+
+/* خلفية البطاقات */
+.bg-white {
+    background-color: #ffffff;
+}
+
+/* تحسين التباعد بين الفقرات */
+.space-y-4 > * + * {
+    margin-top: 1rem;
+}
+
+/* تأثير تحريك البطاقات عند التحويم */
+.transform:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+}
+
+/* ميديا كويري للأجهزة الصغيرة */
+@media (max-width: 768px) {
+    .grid-cols-3 {
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+    }
+}
